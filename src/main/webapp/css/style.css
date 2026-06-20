@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f3efe0;
+    color: #2c3e50;
+    min-height: 100vh;
+}
+.wrapper { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 34px 40px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.12);
+    width: 460px;
+    max-width: 100%;
+}
+h1 { font-size: 22px; text-align: center; margin-bottom: 24px; color: #2c3e50; }
+h1.ok { color: #27ae60; }
+h1.error { color: #c0392b; }
+.campo { display: flex; align-items: center; margin-bottom: 14px; }
+.campo label { width: 95px; text-align: right; margin-right: 12px; font-weight: 600; font-size: 14px; }
+.campo input, .campo select {
+    flex: 1; padding: 8px 10px; border: 1px solid #cdd5e0; border-radius: 6px; font-size: 14px;
+}
+.campo input:focus, .campo select:focus { outline: none; border-color: #2c3e50; }
+.btn {
+    display: block; width: 100%; margin-top: 18px; padding: 11px;
+    background: #5a6675; color: #fff; border: none; border-radius: 6px;
+    font-size: 15px; font-weight: 600; cursor: pointer; text-align: center; text-decoration: none;
+}
+.btn:hover { background: #46505d; }
+.detalle { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.detalle th { text-align: right; padding: 10px 12px; color: #5a6675; width: 45%; vertical-align: top; }
+.detalle td { text-align: left; padding: 10px 12px; font-weight: 700; }
+.detalle tr { border-bottom: 1px solid #eef0f3; }
